@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اتوگالری | راهنمای قیمت محصولات ایران‌خودرو</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#080f1c;--panel:#111d30;--panel2:#17263d;--line:#263852;--text:#f4f7fb;--muted:#9aabc1;--gold:#f4b942;--cyan:#56c7d9;--green:#54d49a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#1c3c5e 0,transparent 42%),var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}.container{max-width:1120px;margin:auto;padding:0 18px}
+.top{border-bottom:1px solid #ffffff14;background:#08111fdd;backdrop-filter:blur(12px);position:sticky;top:0;z-index:4}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:10px;font-weight:900}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--gold),#ff8c38);display:grid;place-items:center;color:#111;font-size:20px}
+.nav small{color:var(--muted)}.navlink{border:1px solid #ffffff25;padding:8px 14px;border-radius:10px;font-size:13px}
+.hero{padding:55px 0 36px}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:25px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:8px;border:1px solid #f4b94255;background:#f4b94212;color:#ffd27b;padding:5px 12px;border-radius:30px;font-size:12px;font-weight:700}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.35;margin:18px 0 12px;font-weight:900;letter-spacing:-1px}h1 span{color:var(--gold)}
+.lead{color:#b8c6d8;max-width:620px;font-size:15px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:12px 19px;border-radius:12px;font-weight:800;font-size:14px;border:1px solid transparent;cursor:pointer}
+.primary{background:linear-gradient(120deg,#ffc85a,#ed9b28);color:#171717;box-shadow:0 8px 25px #f4b94225}.ghost{border-color:#ffffff30;background:#ffffff08}
+.visual{min-height:245px;border-radius:24px;border:1px solid #ffffff16;background:linear-gradient(145deg,#1d3552,#101a2b);position:relative;overflow:hidden;padding:24px;display:flex;flex-direction:column;justify-content:flex-end}
+.visual:before{content:"";position:absolute;width:280px;height:280px;border:1px solid #f4b94235;border-radius:50%;top:-110px;left:-55px;box-shadow:0 0 0 25px #f4b94209,0 0 0 55px #f4b94207}
+.caricon{font-size:90px;position:absolute;left:25px;top:35px;filter:drop-shadow(0 14px 12px #0008);opacity:.92}
+.visual b{font-size:20px;position:relative}.visual small{color:#aebed1;position:relative}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0 30px}
+.stat{background:#111d30;border:1px solid var(--line);border-radius:15px;padding:14px 16px}.stat strong{display:block;color:var(--gold);font-size:20px}.stat span{font-size:12px;color:var(--muted)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:25px 0 15px}.section-head h2{margin:0;font-size:23px}.section-head p{margin:3px 0 0;color:var(--muted);font-size:12px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}.tools input,.tools select{background:var(--panel);border:1px solid var(--line);color:var(--text);padding:11px 13px;border-radius:11px;font:inherit;outline:none}.tools input{flex:1;min-width:190px}.tools select{min-width:150px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.car{background:linear-gradient(145deg,#15243a,#101a2b);border:1px solid var(--line);border-radius:17px;padding:17px;transition:.2s;position:relative;overflow:hidden}
+.car:hover{transform:translateY(-3px);border-color:#d7a44388}.car-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.tag{font-size:10px;padding:4px 9px;border-radius:30px;background:#56c7d91a;color:#8ee4ef}.car-symbol{width:42px;height:42px;display:grid;place-items:center;background:#ffffff0b;border-radius:12px;font-size:22px}
+.car h3{margin:12px 0 2px;font-size:16px}.sub{font-size:11px;color:var(--muted)}.price-label{margin-top:15px;color:var(--muted);font-size:11px}.price{font-size:19px;font-weight:900;color:var(--green);white-space:nowrap}.unit{font-size:10px;color:var(--muted);margin-right:4px}.select-car{margin-top:13px;width:100%;background:#ffffff0b;border:1px solid #ffffff22;color:#fff;border-radius:10px;padding:9px;font:inherit;font-size:12px;cursor:pointer}.select-car:hover{background:#f4b942;color:#111}
+.formbox{margin:35px 0;background:linear-gradient(135deg,#172a43,#101a2b);border:1px solid #344a66;border-radius:22px;padding:24px}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field label{display:block;font-size:12px;color:#bdc9d8;margin-bottom:6px}.field input,.field select{width:100%;padding:12px;border:1px solid #354a64;border-radius:10px;background:#0b1524;color:#fff;font:inherit;outline:none}.field.full{grid-column:1/-1}
+.form-note{font-size:11px;color:var(--muted);margin-top:12px}.formbox button{margin-top:16px;width:100%}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:25px 0}.contact-card{border:1px solid var(--line);background:var(--panel);border-radius:15px;padding:15px}.contact-card b{display:block}.contact-card span{color:var(--muted);font-size:12px}.contact-card a{color:var(--gold);font-weight:800;direction:ltr;display:inline-block;margin-top:5px}
+.notice{border:1px solid #d9a33c55;background:#f4b9420c;border-radius:13px;padding:13px 16px;color:#d6deea;font-size:11px;margin:20px 0}
+footer{border-top:1px solid #ffffff12;color:#71839a;text-align:center;padding:24px 10px;font-size:11px}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.visual{min-height:170px}.caricon{font-size:70px}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.grid{grid-template-columns:1fr}.stats{gap:7px}.stat{padding:10px}.stat strong{font-size:16px}.formgrid,.contact{grid-template-columns:1fr}.field.full{grid-column:auto}.nav small{display:none}.hero{padding-top:35px}}
+</style></head>
+<body>
+<div class="top"><div class="container nav"><div class="brand"><div class="logo">A</div><div>اتوگالری <small style="display:block;font-size:10px;font-weight:500">راهنمای قیمت و درخواست پیگیری</small></div></div><a class="navlink" href="#request">درخواست ثبت‌نام دستی</a></div></div>
+<main class="container">
+<section class="hero"><div class="hero-grid"><div>
+<div class="kicker">● فهرست قیمت محصولات ایران‌خودرو</div>
+<h1>انتخاب خودرو،<br><span>با اطلاع از قیمت کارخانه</span></h1>
+<p class="lead">مدل موردنظرتان را بررسی کنید و برای دریافت راهنمایی درباره فرایند ثبت درخواست، فرم پیگیری را تکمیل کنید.</p>
+<div class="hero-actions"><a class="btn primary" href="#cars">مشاهده خودروها ↓</a><a class="btn ghost" href="#request">درخواست پیگیری</a></div>
+</div><div class="visual"><div class="caricon">🚘</div><b>مسیر انتخاب خودروی شما</b><small>مشاهده مدل‌ها • مقایسه قیمت • درخواست راهنمایی</small></div></div></section>
+<div class="stats"><div class="stat"><strong>۲۷+</strong><span>مدل و تیپ فهرست‌شده</span></div><div class="stat"><strong>کارخانه</strong><span>مبنای نمایش قیمت‌ها</span></div><div class="stat"><strong>آنلاین</strong><span>ثبت درخواست پیگیری</span></div></div>
+<section id="cars"><div class="section-head"><div><h2>محصولات و قیمت‌ها</h2><p>مبالغ به تومان • آخرین فهرست قیمت منتشرشده در دسترس</p></div></div>
+<div class="tools"><input id="search" placeholder="جست‌وجوی نام خودرو…"><select id="category"><option value="">همه گروه‌ها</option><option value="سواری">سواری</option><option value="وانت">وانت</option><option value="مونتاژی">مونتاژی</option></select></div>
+<div class="grid" id="carsGrid"></div>
+</section>
+<section class="formbox" id="request"><div class="section-head"><div><h2>درخواست پیگیری ثبت‌نام دستی</h2><p>اطلاعات تماس و مدل انتخابی را وارد کنید تا گفت‌وگوی روبیکا برایتان باز شود.</p></div></div>
+<form id="requestForm"><div class="formgrid">
+<div class="field"><label for="first">نام</label><input id="first" required maxlength="50" autocomplete="given-name"></div>
+<div class="field"><label for="last">نام خانوادگی</label><input id="last" required maxlength="60" autocomplete="family-name"></div>
+<div class="field full"><label for="model">مدل خودرو</label><select id="model" required><option value="">ابتدا یک خودرو انتخاب کنید</option></select></div>
+</div>
+<p class="form-note">برای امنیت متقاضیان، کد ملی و اطلاعات بانکی در این صفحه دریافت نمی‌شود. ثبت فرم به معنی ثبت‌نام قطعی یا تضمین تخصیص خودرو نیست.</p>
+<button class="btn primary" type="submit">تأیید اطلاعات و ورود به روبیکا ↗</button>
+<p id="status" class="form-note" aria-live="polite"></p></form></section>
+<section><div class="section-head"><div><h2>ارتباط با کارشناسان</h2><p>برای پرسش درباره درخواست خود از راه‌های زیر استفاده کنید.</p></div></div>
+<div class="contact"><div class="contact-card"><b>مدیریت | آقای خالد مونیر</b><span>پاسخ‌گویی و پیگیری درخواست‌ها</span><br><a href="tel:+989937108717">09937108717</a></div><div class="contact-card"><b>کارشناس | آقای حسینی</b><span>راهنمایی متقاضیان</span><br><a href="tel:+989934114670">09934114670</a></div></div>
+<a class="btn primary" href="https://rubika.ir/Khaled_monir" target="_blank" rel="noopener">ورود به گفت‌وگوی روبیکا @Khaled_monir</a>
+</section>
+<div class="notice">این صفحه مستقل از ایران‌خودرو است. قیمت و شرایط نهایی فروش را پیش از پرداخت از مراجع رسمی استعلام کنید.</div>
+</main><footer>اتوگالری • راهنمای مستقل قیمت و درخواست پیگیری</footer>
+<script>
+const cars=[
+["وانت آریسان ۲","۲٬۰۲۶٬۴۰۰٬۰۰۰","وانت"],["وانت آریسان ۲ مانیتوردار","۲٬۰۵۰٬۰۰۰٬۰۰۰","وانت"],
+["سورن پلاس TU5P","۱٬۹۳۱٬۳۷۰٬۰۰۰","سواری"],["سورن XU7P رینگ فولادی","۱٬۷۲۵٬۰۰۰٬۰۰۰","سواری"],["سورن XU7P","اعلام نشده","سواری"],
+["سورن پلاس دوگانه‌سوز کپسول کوچک","۱٬۹۲۴٬۱۰۰٬۰۰۰","سواری"],["سورن پلاس دوگانه‌سوز کپسول بزرگ","اعلام نشده","سواری"],
+["دنا پلاس MT6 رینگ فولادی","۲٬۰۸۲٬۶۰۰٬۰۰۰","سواری"],["دنا پلاس MT6","۲٬۱۷۲٬۷۰۰٬۰۰۰","سواری"],["دنا پلاس اتوماتیک","۲٬۶۱۱٬۰۰۰٬۰۰۰","سواری"],
+["پژو ۲۰۷ TU3","۱٬۷۴۰٬۰۰۰٬۰۰۰","سواری"],["پژو ۲۰۷ دنده‌ای هیدرولیک","۱٬۷۹۲٬۰۰۰٬۰۰۰","سواری"],["پژو ۲۰۷ دنده‌ای فرمان برقی","۱٬۸۴۷٬۷۰۰٬۰۰۰","سواری"],["پژو ۲۰۷ دنده‌ای پانوراما رینگ فولادی","۱٬۹۲۱٬۰۰۰٬۰۰۰","سواری"],["پژو ۲۰۷ دنده‌ای پانوراما","۱٬۹۶۷٬۰۰۰٬۰۰۰","سواری"],["پژو ۲۰۷ اتوماتیک","۲٬۱۷۷٬۰۰۰٬۰۰۰","سواری"],["پژو ۲۰۷ اتوماتیک پانوراما","۲٬۲۲۶٬۰۰۰٬۰۰۰","سواری"],
+["رانا پلاس","۱٬۶۲۲٬۷۰۰٬۰۰۰","سواری"],["تارا دستی V1","۲٬۰۶۳٬۷۰۰٬۰۰۰","سواری"],["تارا اتوماتیک V4","توقف فروش","سواری"],["تارا اتوماتیک توربو","۲٬۷۴۰٬۰۰۰٬۰۰۰","سواری"],
+["هایما S5 پرو","توقف تولید","مونتاژی"],["هایما S7 پرو","توقف تولید","مونتاژی"],["هایما 8S","توقف تولید","مونتاژی"],["هایما 7X","توقف تولید","مونتاژی"],["پیکاپ فوتون اتوماتیک","۶٬۳۴۷٬۰۰۰٬۰۰۰","مونتاژی"],["ری‌را","۳٬۲۰۰٬۰۰۰٬۰۰۰","سواری"]
+];
+const grid=document.getElementById('carsGrid'), model=document.getElementById('model');
+function render(){let q=document.getElementById('search').value.trim().toLowerCase(),cat=document.getElementById('category').value;grid.innerHTML='';
+cars.filter(c=>(!q||c[0].toLowerCase().includes(q))&&(!cat||c[2]===cat)).forEach(c=>{let d=document.createElement('article');d.className='car';d.innerHTML=`<div class="car-top"><span class="tag">${c[2]}</span><span class="car-symbol">🚗</span></div><h3>${c[0]}</h3><div class="sub">قیمت اعلامی کارخانه</div><div class="price-label">مبلغ به تومان</div><div class="price">${c[1]} ${/^[۰-۹٬]+$/.test(c[1])?'<span class="unit">تومان</span>':''}</div><button class="select-car" type="button">انتخاب این خودرو</button>`;d.querySelector('button').onclick=()=>{model.value=c[0];document.getElementById('request').scrollIntoView({behavior:'smooth'});};grid.appendChild(d);});}
+cars.forEach(c=>{let o=document.createElement('option');o.value=c[0];o.textContent=c[0];model.appendChild(o)});render();
+document.getElementById('search').addEventListener('input',render);document.getElementById('category').addEventListener('change',render);
+document.getElementById('requestForm').addEventListener('submit',e=>{e.preventDefault();if(!e.currentTarget.reportValidity())return;const first=document.getElementById('first').value.trim(),last=document.getElementById('last').value.trim(),car=model.value;document.getElementById('status').textContent='فرم تکمیل شد. روبیکا باز می‌شود؛ لطفاً پیام درخواست را در گفت‌وگو بررسی و خودتان ارسال کنید.';window.open('https://rubika.ir/Khaled_monir','_blank','noopener');});
+</script></body></html>
